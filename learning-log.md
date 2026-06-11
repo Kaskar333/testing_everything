@@ -1,8 +1,8 @@
 # My Learning Log
 
 ## What I Learned Today
-- Git tracks changes to files over time
-
+- Git is like a time machine for your files
+- Every commit is a snapshot you can go back to
 
 ## About This Project
 - I'm learning Git and version control to track my work.
